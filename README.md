@@ -10,6 +10,16 @@
 📝 한국여성과학기술인육성재단 WISET Engineering Research Team- 의료 AI 에이전트의 오류 전파 탐지 및 신뢰성 검증 프레임워크 개발 `2026.04 - 2026.10`  <br />
 </div>
 
+## <div align="center">📚Research & Publications📚</div>
+<div align=center>
+
+📝 **CISC-W 2026** - *Embodied Agent의 안전성과 실행 비용에 대한 SAS-MAS 비교 분석* <br />
+`Comparative Analysis of SAS and MAS for Safety and Execution Cost in Embodied Agents` <br />
+
+📝 **WISA 2026** - *Performance–Cost Trade-off Between Single-Agent and Multi-Agent Systems for Malicious IP Classification in Security Operations Centers* <br />
+
+</div>
+
 ## <div align="center">⚒️Tech Stack⚒️</div>
 
 <div align="center">
@@ -46,6 +56,7 @@
 </div>
     
 <br />
+
 ## <div align="center">🏆Awards🏆</div>
 <div align=center>
 
